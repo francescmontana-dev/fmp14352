@@ -1,28 +1,28 @@
 {
   "station": "El Masnou NE",
-  "generated_at_utc": "2026-12-01T07:23:12.430712+00:00",
-  "matched_model_time": "2026-12-01T07:00",
-  "observed_time_utc": "2026,12,1,7,23,7",
+  "generated_at_utc": "2026-12-01T07:33:12.438878+00:00",
+  "matched_model_time": "2026-12-01T08:00",
+  "observed_time_utc": "2026,12,1,7,33,7",
   "real": {
     "temperature_c": 12.1,
     "humidity_pct": 79,
-    "pressure_hpa": 1027.3,
-    "wind_speed_kmh": 5.0,
-    "wind_gust_kmh": 9.0,
+    "pressure_hpa": 1027.5,
+    "wind_speed_kmh": 3.0,
+    "wind_gust_kmh": 7.0,
     "dominant_wind_dir": "N",
     "rain_today_mm": 0.0
   },
   "forecast": {
-    "temperature_c": 8.4,
-    "humidity_pct": 94,
-    "pressure_hpa": 1026.6,
-    "wind_speed_kmh": 6.0
+    "temperature_c": 8.9,
+    "humidity_pct": 92,
+    "pressure_hpa": 1027.0,
+    "wind_speed_kmh": 6.5
   },
   "deviation": {
-    "temperature_c": 3.7,
-    "humidity_pct": -15,
-    "pressure_hpa": 0.7,
-    "wind_speed_kmh": -1.0
+    "temperature_c": 3.2,
+    "humidity_pct": -13,
+    "pressure_hpa": 0.5,
+    "wind_speed_kmh": -3.5
   },
   "learning": {
     "bias_temperature_c": {
@@ -40,6 +40,6 @@
     "temperature": "alta",
     "humidity": "alta",
     "pressure": "baja",
-    "wind": "baja"
+    "wind": "media"
   }
 }
