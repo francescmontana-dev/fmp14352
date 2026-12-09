@@ -1,7 +1,7 @@
 {
   "zona": "Maresme central",
-  "data": "09/12/2026 08:04",
-  "indexTotal": 10,
+  "data": "09/12/2026 08:34",
+  "indexTotal": 9,
   "risc": "baix",
   "dominant": {
     "nom": "Cupressàcies",
@@ -11,39 +11,39 @@
   "tipus": [
     {
       "nom": "Plàtan",
-      "valor": 8
+      "valor": 7
     },
     {
       "nom": "Cupressàcies",
-      "valor": 16
+      "valor": 15
     },
     {
       "nom": "Parietària",
-      "valor": 16
+      "valor": 15
     },
     {
       "nom": "Pi",
-      "valor": 8
+      "valor": 7
     },
     {
       "nom": "Gramínies",
-      "valor": 8
+      "valor": 7
     },
     {
       "nom": "Olivera",
-      "valor": 4
+      "valor": 3
     }
   ],
   "historic": [],
   "previsio": [
     {
       "dia": "Demà",
-      "index": 7,
+      "index": 6,
       "risc": "baix"
     },
     {
       "dia": "Demà passat",
-      "index": 6,
+      "index": 5,
       "risc": "baix"
     }
   ]
