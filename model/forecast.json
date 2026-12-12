@@ -1,6 +1,6 @@
 {
   "station": "El Masnou NE",
-  "generated_at_utc": "2026-12-12T09:23:12.350924+00:00",
+  "generated_at_utc": "2026-12-12T09:33:12.363291+00:00",
   "latitude": 41.48,
   "longitude": 2.31,
   "timezone": "UTC",
@@ -62,134 +62,134 @@
     },
     {
       "time": "2026-12-12T06:00",
-      "temperature_c": 4.3,
-      "humidity_pct": 94,
+      "temperature_c": 3.9,
+      "humidity_pct": 95,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1020.3,
+      "pressure_hpa": 1020.0,
       "wind_speed_kmh": 8.0,
-      "wind_direction_deg": 355
+      "wind_direction_deg": 350
     },
     {
       "time": "2026-12-12T07:00",
-      "temperature_c": 4.4,
-      "humidity_pct": 93,
+      "temperature_c": 3.9,
+      "humidity_pct": 95,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1021.0,
+      "pressure_hpa": 1020.8,
       "wind_speed_kmh": 8.0,
       "wind_direction_deg": 352
     },
     {
       "time": "2026-12-12T08:00",
-      "temperature_c": 4.9,
+      "temperature_c": 4.6,
       "humidity_pct": 92,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1021.5,
-      "wind_speed_kmh": 7.7,
-      "wind_direction_deg": 349
+      "pressure_hpa": 1021.3,
+      "wind_speed_kmh": 7.6,
+      "wind_direction_deg": 355
     },
     {
       "time": "2026-12-12T09:00",
-      "temperature_c": 7.4,
-      "humidity_pct": 85,
+      "temperature_c": 7.1,
+      "humidity_pct": 86,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1022.0,
-      "wind_speed_kmh": 6.4,
-      "wind_direction_deg": 344
+      "pressure_hpa": 1021.8,
+      "wind_speed_kmh": 6.3,
+      "wind_direction_deg": 347
     },
     {
       "time": "2026-12-12T10:00",
-      "temperature_c": 10.5,
-      "humidity_pct": 72,
+      "temperature_c": 10.3,
+      "humidity_pct": 73,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1022.6,
+      "pressure_hpa": 1022.3,
       "wind_speed_kmh": 5.1,
-      "wind_direction_deg": 315
+      "wind_direction_deg": 309
     },
     {
       "time": "2026-12-12T11:00",
-      "temperature_c": 12.7,
+      "temperature_c": 12.5,
       "humidity_pct": 66,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1022.8,
-      "wind_speed_kmh": 4.0,
-      "wind_direction_deg": 297
+      "pressure_hpa": 1022.5,
+      "wind_speed_kmh": 4.1,
+      "wind_direction_deg": 285
     },
     {
       "time": "2026-12-12T12:00",
-      "temperature_c": 14.0,
-      "humidity_pct": 63,
+      "temperature_c": 13.8,
+      "humidity_pct": 65,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1022.6,
-      "wind_speed_kmh": 3.6,
-      "wind_direction_deg": 270
+      "pressure_hpa": 1022.3,
+      "wind_speed_kmh": 4.3,
+      "wind_direction_deg": 265
     },
     {
       "time": "2026-12-12T13:00",
-      "temperature_c": 14.5,
-      "humidity_pct": 64,
+      "temperature_c": 14.3,
+      "humidity_pct": 67,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1022.2,
-      "wind_speed_kmh": 4.7,
-      "wind_direction_deg": 247
+      "pressure_hpa": 1022.1,
+      "wind_speed_kmh": 5.3,
+      "wind_direction_deg": 242
     },
     {
       "time": "2026-12-12T14:00",
-      "temperature_c": 14.7,
-      "humidity_pct": 62,
+      "temperature_c": 14.5,
+      "humidity_pct": 64,
       "precipitation_mm": 0.0,
       "pressure_hpa": 1022.0,
-      "wind_speed_kmh": 5.1,
-      "wind_direction_deg": 225
+      "wind_speed_kmh": 6.4,
+      "wind_direction_deg": 227
     },
     {
       "time": "2026-12-12T15:00",
-      "temperature_c": 14.4,
+      "temperature_c": 14.3,
       "humidity_pct": 64,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1022.1,
-      "wind_speed_kmh": 6.3,
-      "wind_direction_deg": 211
+      "pressure_hpa": 1022.2,
+      "wind_speed_kmh": 6.1,
+      "wind_direction_deg": 208
     },
     {
       "time": "2026-12-12T16:00",
-      "temperature_c": 13.5,
-      "humidity_pct": 72,
+      "temperature_c": 13.2,
+      "humidity_pct": 74,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1022.3,
-      "wind_speed_kmh": 6.0,
-      "wind_direction_deg": 197
+      "pressure_hpa": 1022.5,
+      "wind_speed_kmh": 5.8,
+      "wind_direction_deg": 187
     },
     {
       "time": "2026-12-12T17:00",
-      "temperature_c": 12.1,
-      "humidity_pct": 85,
+      "temperature_c": 11.8,
+      "humidity_pct": 86,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1022.9,
-      "wind_speed_kmh": 4.8,
-      "wind_direction_deg": 193
+      "pressure_hpa": 1023.1,
+      "wind_speed_kmh": 4.3,
+      "wind_direction_deg": 180
     },
     {
       "time": "2026-12-12T18:00",
-      "temperature_c": 11.6,
-      "humidity_pct": 89,
+      "temperature_c": 11.4,
+      "humidity_pct": 88,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1023.3,
-      "wind_speed_kmh": 2.5,
+      "pressure_hpa": 1023.5,
+      "wind_speed_kmh": 1.0,
       "wind_direction_deg": 225
     },
     {
       "time": "2026-12-12T19:00",
-      "temperature_c": 11.2,
-      "humidity_pct": 90,
+      "temperature_c": 10.9,
+      "humidity_pct": 88,
       "precipitation_mm": 0.0,
       "pressure_hpa": 1024.0,
-      "wind_speed_kmh": 3.6,
-      "wind_direction_deg": 307
+      "wind_speed_kmh": 3.4,
+      "wind_direction_deg": 328
     },
     {
       "time": "2026-12-12T20:00",
-      "temperature_c": 9.1,
-      "humidity_pct": 92,
+      "temperature_c": 8.6,
+      "humidity_pct": 91,
       "precipitation_mm": 0.0,
       "pressure_hpa": 1024.3,
       "wind_speed_kmh": 5.9,
@@ -197,244 +197,244 @@
     },
     {
       "time": "2026-12-12T21:00",
-      "temperature_c": 7.7,
+      "temperature_c": 7.3,
       "humidity_pct": 93,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1024.8,
-      "wind_speed_kmh": 6.5,
-      "wind_direction_deg": 357
-    },
-    {
-      "time": "2026-12-12T22:00",
-      "temperature_c": 7.0,
-      "humidity_pct": 93,
-      "precipitation_mm": 0.0,
-      "pressure_hpa": 1024.9,
+      "pressure_hpa": 1024.7,
       "wind_speed_kmh": 6.9,
       "wind_direction_deg": 354
     },
     {
-      "time": "2026-12-12T23:00",
-      "temperature_c": 6.5,
+      "time": "2026-12-12T22:00",
+      "temperature_c": 6.7,
       "humidity_pct": 93,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1024.9,
-      "wind_speed_kmh": 7.2,
-      "wind_direction_deg": 354
-    },
-    {
-      "time": "2026-12-13T00:00",
-      "temperature_c": 6.2,
-      "humidity_pct": 93,
-      "precipitation_mm": 0.0,
-      "pressure_hpa": 1024.8,
-      "wind_speed_kmh": 7.3,
+      "pressure_hpa": 1024.7,
+      "wind_speed_kmh": 6.9,
       "wind_direction_deg": 351
     },
     {
-      "time": "2026-12-13T01:00",
-      "temperature_c": 5.9,
-      "humidity_pct": 93,
+      "time": "2026-12-12T23:00",
+      "temperature_c": 6.3,
+      "humidity_pct": 92,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1024.9,
+      "pressure_hpa": 1024.8,
       "wind_speed_kmh": 7.3,
       "wind_direction_deg": 349
     },
     {
-      "time": "2026-12-13T02:00",
-      "temperature_c": 5.8,
-      "humidity_pct": 93,
+      "time": "2026-12-13T00:00",
+      "temperature_c": 6.0,
+      "humidity_pct": 92,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1025.3,
+      "pressure_hpa": 1024.7,
       "wind_speed_kmh": 7.4,
       "wind_direction_deg": 346
     },
     {
-      "time": "2026-12-13T03:00",
+      "time": "2026-12-13T01:00",
       "temperature_c": 5.7,
-      "humidity_pct": 94,
+      "humidity_pct": 92,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1025.2,
+      "pressure_hpa": 1024.7,
+      "wind_speed_kmh": 7.1,
+      "wind_direction_deg": 345
+    },
+    {
+      "time": "2026-12-13T02:00",
+      "temperature_c": 5.7,
+      "humidity_pct": 92,
+      "precipitation_mm": 0.0,
+      "pressure_hpa": 1025.1,
       "wind_speed_kmh": 7.2,
       "wind_direction_deg": 342
     },
     {
-      "time": "2026-12-13T04:00",
-      "temperature_c": 5.9,
-      "humidity_pct": 94,
-      "precipitation_mm": 0.0,
-      "pressure_hpa": 1024.9,
-      "wind_speed_kmh": 7.3,
-      "wind_direction_deg": 340
-    },
-    {
-      "time": "2026-12-13T05:00",
-      "temperature_c": 6.1,
-      "humidity_pct": 93,
-      "precipitation_mm": 0.0,
-      "pressure_hpa": 1024.8,
-      "wind_speed_kmh": 7.5,
-      "wind_direction_deg": 343
-    },
-    {
-      "time": "2026-12-13T06:00",
-      "temperature_c": 5.7,
-      "humidity_pct": 91,
+      "time": "2026-12-13T03:00",
+      "temperature_c": 5.6,
+      "humidity_pct": 92,
       "precipitation_mm": 0.0,
       "pressure_hpa": 1025.0,
       "wind_speed_kmh": 7.6,
       "wind_direction_deg": 341
     },
     {
-      "time": "2026-12-13T07:00",
-      "temperature_c": 5.8,
-      "humidity_pct": 89,
+      "time": "2026-12-13T04:00",
+      "temperature_c": 5.5,
+      "humidity_pct": 91,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1025.3,
+      "pressure_hpa": 1024.8,
       "wind_speed_kmh": 7.6,
       "wind_direction_deg": 341
     },
     {
+      "time": "2026-12-13T05:00",
+      "temperature_c": 5.3,
+      "humidity_pct": 89,
+      "precipitation_mm": 0.0,
+      "pressure_hpa": 1024.7,
+      "wind_speed_kmh": 8.2,
+      "wind_direction_deg": 345
+    },
+    {
+      "time": "2026-12-13T06:00",
+      "temperature_c": 5.0,
+      "humidity_pct": 88,
+      "precipitation_mm": 0.0,
+      "pressure_hpa": 1024.9,
+      "wind_speed_kmh": 7.9,
+      "wind_direction_deg": 344
+    },
+    {
+      "time": "2026-12-13T07:00",
+      "temperature_c": 4.7,
+      "humidity_pct": 88,
+      "precipitation_mm": 0.0,
+      "pressure_hpa": 1025.2,
+      "wind_speed_kmh": 8.2,
+      "wind_direction_deg": 345
+    },
+    {
       "time": "2026-12-13T08:00",
-      "temperature_c": 6.3,
+      "temperature_c": 5.2,
       "humidity_pct": 86,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1025.6,
-      "wind_speed_kmh": 7.5,
-      "wind_direction_deg": 343
+      "pressure_hpa": 1025.7,
+      "wind_speed_kmh": 7.8,
+      "wind_direction_deg": 347
     },
     {
       "time": "2026-12-13T09:00",
-      "temperature_c": 8.3,
-      "humidity_pct": 79,
+      "temperature_c": 7.5,
+      "humidity_pct": 81,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1026.0,
-      "wind_speed_kmh": 6.0,
-      "wind_direction_deg": 343
+      "pressure_hpa": 1026.1,
+      "wind_speed_kmh": 6.8,
+      "wind_direction_deg": 335
     },
     {
       "time": "2026-12-13T10:00",
-      "temperature_c": 10.8,
-      "humidity_pct": 67,
+      "temperature_c": 10.7,
+      "humidity_pct": 68,
       "precipitation_mm": 0.0,
       "pressure_hpa": 1026.4,
-      "wind_speed_kmh": 6.4,
-      "wind_direction_deg": 313
+      "wind_speed_kmh": 6.6,
+      "wind_direction_deg": 319
     },
     {
       "time": "2026-12-13T11:00",
-      "temperature_c": 12.3,
+      "temperature_c": 12.6,
       "humidity_pct": 63,
       "precipitation_mm": 0.0,
       "pressure_hpa": 1026.2,
-      "wind_speed_kmh": 6.0,
-      "wind_direction_deg": 303
+      "wind_speed_kmh": 6.1,
+      "wind_direction_deg": 298
     },
     {
       "time": "2026-12-13T12:00",
-      "temperature_c": 13.7,
-      "humidity_pct": 61,
+      "temperature_c": 14.1,
+      "humidity_pct": 58,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1025.4,
-      "wind_speed_kmh": 4.5,
-      "wind_direction_deg": 284
+      "pressure_hpa": 1025.2,
+      "wind_speed_kmh": 5.8,
+      "wind_direction_deg": 274
     },
     {
       "time": "2026-12-13T13:00",
-      "temperature_c": 14.6,
-      "humidity_pct": 58,
-      "precipitation_mm": 0.0,
-      "pressure_hpa": 1024.9,
-      "wind_speed_kmh": 5.9,
-      "wind_direction_deg": 259
-    },
-    {
-      "time": "2026-12-13T14:00",
-      "temperature_c": 14.9,
-      "humidity_pct": 55,
-      "precipitation_mm": 0.0,
-      "pressure_hpa": 1024.5,
-      "wind_speed_kmh": 5.4,
-      "wind_direction_deg": 262
-    },
-    {
-      "time": "2026-12-13T15:00",
       "temperature_c": 14.8,
       "humidity_pct": 56,
       "precipitation_mm": 0.0,
       "pressure_hpa": 1024.5,
-      "wind_speed_kmh": 4.3,
+      "wind_speed_kmh": 6.3,
       "wind_direction_deg": 246
     },
     {
-      "time": "2026-12-13T16:00",
-      "temperature_c": 14.1,
-      "humidity_pct": 62,
+      "time": "2026-12-13T14:00",
+      "temperature_c": 15.0,
+      "humidity_pct": 55,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1024.3,
-      "wind_speed_kmh": 3.8,
-      "wind_direction_deg": 197
+      "pressure_hpa": 1024.2,
+      "wind_speed_kmh": 6.3,
+      "wind_direction_deg": 246
+    },
+    {
+      "time": "2026-12-13T15:00",
+      "temperature_c": 14.9,
+      "humidity_pct": 56,
+      "precipitation_mm": 0.0,
+      "pressure_hpa": 1024.2,
+      "wind_speed_kmh": 4.5,
+      "wind_direction_deg": 241
+    },
+    {
+      "time": "2026-12-13T16:00",
+      "temperature_c": 14.2,
+      "humidity_pct": 63,
+      "precipitation_mm": 0.0,
+      "pressure_hpa": 1024.4,
+      "wind_speed_kmh": 2.3,
+      "wind_direction_deg": 198
     },
     {
       "time": "2026-12-13T17:00",
-      "temperature_c": 13.1,
-      "humidity_pct": 68,
+      "temperature_c": 12.9,
+      "humidity_pct": 72,
       "precipitation_mm": 0.0,
       "pressure_hpa": 1024.8,
-      "wind_speed_kmh": 1.8,
-      "wind_direction_deg": 37
+      "wind_speed_kmh": 2.1,
+      "wind_direction_deg": 121
     },
     {
       "time": "2026-12-13T18:00",
-      "temperature_c": 10.4,
-      "humidity_pct": 78,
+      "temperature_c": 10.7,
+      "humidity_pct": 82,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1025.4,
-      "wind_speed_kmh": 5.5,
-      "wind_direction_deg": 23
+      "pressure_hpa": 1025.5,
+      "wind_speed_kmh": 5.2,
+      "wind_direction_deg": 25
     },
     {
       "time": "2026-12-13T19:00",
       "temperature_c": 8.4,
-      "humidity_pct": 85,
+      "humidity_pct": 88,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1026.1,
+      "pressure_hpa": 1025.9,
       "wind_speed_kmh": 6.9,
-      "wind_direction_deg": 6
+      "wind_direction_deg": 9
     },
     {
       "time": "2026-12-13T20:00",
       "temperature_c": 7.4,
-      "humidity_pct": 91,
+      "humidity_pct": 92,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1026.6,
+      "pressure_hpa": 1026.4,
       "wind_speed_kmh": 7.2,
-      "wind_direction_deg": 6
+      "wind_direction_deg": 3
     },
     {
       "time": "2026-12-13T21:00",
       "temperature_c": 6.8,
       "humidity_pct": 94,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1026.8,
+      "pressure_hpa": 1026.7,
       "wind_speed_kmh": 7.6,
       "wind_direction_deg": 360
     },
     {
       "time": "2026-12-13T22:00",
-      "temperature_c": 6.4,
-      "humidity_pct": 95,
+      "temperature_c": 6.2,
+      "humidity_pct": 94,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1027.0,
+      "pressure_hpa": 1026.8,
       "wind_speed_kmh": 7.9,
-      "wind_direction_deg": 360
+      "wind_direction_deg": 357
     },
     {
       "time": "2026-12-13T23:00",
       "temperature_c": 6.1,
       "humidity_pct": 94,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1027.2,
+      "pressure_hpa": 1027.0,
       "wind_speed_kmh": 8.3,
       "wind_direction_deg": 358
     },
@@ -443,7 +443,7 @@
       "temperature_c": 5.8,
       "humidity_pct": 94,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1027.1,
+      "pressure_hpa": 1026.9,
       "wind_speed_kmh": 8.0,
       "wind_direction_deg": 352
     },
@@ -452,702 +452,702 @@
       "temperature_c": 5.6,
       "humidity_pct": 94,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1026.9,
-      "wind_speed_kmh": 8.0,
-      "wind_direction_deg": 355
-    },
-    {
-      "time": "2026-12-14T02:00",
-      "temperature_c": 5.5,
-      "humidity_pct": 92,
-      "precipitation_mm": 0.0,
-      "pressure_hpa": 1027.2,
+      "pressure_hpa": 1026.6,
       "wind_speed_kmh": 8.0,
       "wind_direction_deg": 352
     },
     {
-      "time": "2026-12-14T03:00",
-      "temperature_c": 5.3,
-      "humidity_pct": 93,
+      "time": "2026-12-14T02:00",
+      "temperature_c": 5.4,
+      "humidity_pct": 94,
       "precipitation_mm": 0.0,
       "pressure_hpa": 1026.8,
-      "wind_speed_kmh": 8.2,
-      "wind_direction_deg": 345
+      "wind_speed_kmh": 7.8,
+      "wind_direction_deg": 347
+    },
+    {
+      "time": "2026-12-14T03:00",
+      "temperature_c": 5.4,
+      "humidity_pct": 92,
+      "precipitation_mm": 0.0,
+      "pressure_hpa": 1026.4,
+      "wind_speed_kmh": 8.0,
+      "wind_direction_deg": 350
     },
     {
       "time": "2026-12-14T04:00",
-      "temperature_c": 5.7,
+      "temperature_c": 5.4,
       "humidity_pct": 91,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1026.5,
-      "wind_speed_kmh": 8.7,
-      "wind_direction_deg": 343
+      "pressure_hpa": 1026.1,
+      "wind_speed_kmh": 8.3,
+      "wind_direction_deg": 342
     },
     {
       "time": "2026-12-14T05:00",
-      "temperature_c": 5.8,
-      "humidity_pct": 90,
+      "temperature_c": 5.5,
+      "humidity_pct": 89,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1026.3,
+      "pressure_hpa": 1026.0,
       "wind_speed_kmh": 7.9,
       "wind_direction_deg": 344
     },
     {
       "time": "2026-12-14T06:00",
-      "temperature_c": 6.0,
-      "humidity_pct": 89,
+      "temperature_c": 5.5,
+      "humidity_pct": 88,
       "precipitation_mm": 0.0,
       "pressure_hpa": 1026.3,
-      "wind_speed_kmh": 8.2,
-      "wind_direction_deg": 337
+      "wind_speed_kmh": 8.6,
+      "wind_direction_deg": 345
     },
     {
       "time": "2026-12-14T07:00",
-      "temperature_c": 6.0,
-      "humidity_pct": 89,
+      "temperature_c": 5.5,
+      "humidity_pct": 88,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1026.6,
-      "wind_speed_kmh": 8.5,
-      "wind_direction_deg": 348
+      "pressure_hpa": 1026.8,
+      "wind_speed_kmh": 8.0,
+      "wind_direction_deg": 352
     },
     {
       "time": "2026-12-14T08:00",
-      "temperature_c": 6.1,
-      "humidity_pct": 89,
+      "temperature_c": 5.7,
+      "humidity_pct": 87,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1027.0,
-      "wind_speed_kmh": 8.0,
-      "wind_direction_deg": 342
+      "pressure_hpa": 1027.2,
+      "wind_speed_kmh": 8.4,
+      "wind_direction_deg": 350
     },
     {
       "time": "2026-12-14T09:00",
-      "temperature_c": 8.2,
+      "temperature_c": 7.9,
       "humidity_pct": 82,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1027.2,
-      "wind_speed_kmh": 6.8,
-      "wind_direction_deg": 342
+      "pressure_hpa": 1027.5,
+      "wind_speed_kmh": 7.8,
+      "wind_direction_deg": 338
     },
     {
       "time": "2026-12-14T10:00",
-      "temperature_c": 11.5,
+      "temperature_c": 11.4,
       "humidity_pct": 68,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1027.5,
-      "wind_speed_kmh": 6.4,
-      "wind_direction_deg": 333
+      "pressure_hpa": 1027.8,
+      "wind_speed_kmh": 5.9,
+      "wind_direction_deg": 322
     },
     {
       "time": "2026-12-14T11:00",
       "temperature_c": 13.5,
       "humidity_pct": 61,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1027.2,
-      "wind_speed_kmh": 5.9,
-      "wind_direction_deg": 308
+      "pressure_hpa": 1027.7,
+      "wind_speed_kmh": 6.6,
+      "wind_direction_deg": 315
     },
     {
       "time": "2026-12-14T12:00",
-      "temperature_c": 14.8,
+      "temperature_c": 14.9,
       "humidity_pct": 57,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1026.4,
-      "wind_speed_kmh": 5.5,
-      "wind_direction_deg": 281
+      "pressure_hpa": 1026.8,
+      "wind_speed_kmh": 4.9,
+      "wind_direction_deg": 287
     },
     {
       "time": "2026-12-14T13:00",
-      "temperature_c": 15.7,
-      "humidity_pct": 55,
+      "temperature_c": 15.6,
+      "humidity_pct": 58,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1025.7,
-      "wind_speed_kmh": 5.1,
-      "wind_direction_deg": 266
+      "pressure_hpa": 1026.2,
+      "wind_speed_kmh": 4.0,
+      "wind_direction_deg": 243
     },
     {
       "time": "2026-12-14T14:00",
-      "temperature_c": 16.0,
-      "humidity_pct": 54,
+      "temperature_c": 15.8,
+      "humidity_pct": 55,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1025.6,
-      "wind_speed_kmh": 3.3,
-      "wind_direction_deg": 221
+      "pressure_hpa": 1025.9,
+      "wind_speed_kmh": 4.8,
+      "wind_direction_deg": 222
     },
     {
       "time": "2026-12-14T15:00",
-      "temperature_c": 15.7,
-      "humidity_pct": 57,
+      "temperature_c": 15.6,
+      "humidity_pct": 56,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1025.9,
-      "wind_speed_kmh": 4.4,
-      "wind_direction_deg": 145
+      "pressure_hpa": 1026.0,
+      "wind_speed_kmh": 4.6,
+      "wind_direction_deg": 219
     },
     {
       "time": "2026-12-14T16:00",
-      "temperature_c": 14.2,
-      "humidity_pct": 65,
+      "temperature_c": 14.6,
+      "humidity_pct": 63,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1026.1,
-      "wind_speed_kmh": 4.0,
-      "wind_direction_deg": 117
+      "pressure_hpa": 1026.2,
+      "wind_speed_kmh": 3.6,
+      "wind_direction_deg": 233
     },
     {
       "time": "2026-12-14T17:00",
-      "temperature_c": 12.4,
-      "humidity_pct": 76,
+      "temperature_c": 13.0,
+      "humidity_pct": 71,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1026.4,
+      "pressure_hpa": 1026.6,
       "wind_speed_kmh": 2.7,
-      "wind_direction_deg": 67
+      "wind_direction_deg": 293
     },
     {
       "time": "2026-12-14T18:00",
-      "temperature_c": 11.1,
+      "temperature_c": 11.0,
       "humidity_pct": 79,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1026.9,
-      "wind_speed_kmh": 3.6,
-      "wind_direction_deg": 354
+      "pressure_hpa": 1027.1,
+      "wind_speed_kmh": 5.3,
+      "wind_direction_deg": 332
     },
     {
       "time": "2026-12-14T19:00",
-      "temperature_c": 9.5,
+      "temperature_c": 9.4,
       "humidity_pct": 85,
       "precipitation_mm": 0.0,
       "pressure_hpa": 1027.5,
-      "wind_speed_kmh": 5.8,
+      "wind_speed_kmh": 6.6,
       "wind_direction_deg": 338
     },
     {
       "time": "2026-12-14T20:00",
-      "temperature_c": 8.6,
-      "humidity_pct": 89,
+      "temperature_c": 8.7,
+      "humidity_pct": 87,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1027.5,
-      "wind_speed_kmh": 6.9,
-      "wind_direction_deg": 332
+      "pressure_hpa": 1027.7,
+      "wind_speed_kmh": 7.1,
+      "wind_direction_deg": 336
     },
     {
       "time": "2026-12-14T21:00",
-      "temperature_c": 8.6,
+      "temperature_c": 8.4,
       "humidity_pct": 87,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1027.4,
-      "wind_speed_kmh": 7.9,
-      "wind_direction_deg": 330
+      "pressure_hpa": 1027.8,
+      "wind_speed_kmh": 7.7,
+      "wind_direction_deg": 332
     },
     {
       "time": "2026-12-14T22:00",
-      "temperature_c": 8.5,
+      "temperature_c": 8.2,
       "humidity_pct": 86,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1027.3,
-      "wind_speed_kmh": 8.3,
-      "wind_direction_deg": 326
+      "pressure_hpa": 1027.7,
+      "wind_speed_kmh": 8.2,
+      "wind_direction_deg": 331
     },
     {
       "time": "2026-12-14T23:00",
-      "temperature_c": 8.3,
+      "temperature_c": 8.1,
+      "humidity_pct": 86,
+      "precipitation_mm": 0.0,
+      "pressure_hpa": 1027.7,
+      "wind_speed_kmh": 8.5,
+      "wind_direction_deg": 332
+    },
+    {
+      "time": "2026-12-15T00:00",
+      "temperature_c": 7.9,
       "humidity_pct": 84,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1027.3,
+      "pressure_hpa": 1027.4,
+      "wind_speed_kmh": 8.7,
+      "wind_direction_deg": 330
+    },
+    {
+      "time": "2026-12-15T01:00",
+      "temperature_c": 7.8,
+      "humidity_pct": 82,
+      "precipitation_mm": 0.0,
+      "pressure_hpa": 1027.1,
+      "wind_speed_kmh": 8.4,
+      "wind_direction_deg": 329
+    },
+    {
+      "time": "2026-12-15T02:00",
+      "temperature_c": 7.8,
+      "humidity_pct": 81,
+      "precipitation_mm": 0.0,
+      "pressure_hpa": 1027.1,
       "wind_speed_kmh": 8.6,
       "wind_direction_deg": 327
     },
     {
-      "time": "2026-12-15T00:00",
-      "temperature_c": 8.1,
-      "humidity_pct": 83,
-      "precipitation_mm": 0.0,
-      "pressure_hpa": 1026.9,
-      "wind_speed_kmh": 8.9,
-      "wind_direction_deg": 328
-    },
-    {
-      "time": "2026-12-15T01:00",
-      "temperature_c": 7.9,
-      "humidity_pct": 82,
-      "precipitation_mm": 0.0,
-      "pressure_hpa": 1026.6,
-      "wind_speed_kmh": 8.9,
-      "wind_direction_deg": 328
-    },
-    {
-      "time": "2026-12-15T02:00",
-      "temperature_c": 7.9,
-      "humidity_pct": 79,
-      "precipitation_mm": 0.0,
-      "pressure_hpa": 1026.7,
-      "wind_speed_kmh": 9.1,
-      "wind_direction_deg": 326
-    },
-    {
       "time": "2026-12-15T03:00",
-      "temperature_c": 7.8,
-      "humidity_pct": 77,
-      "precipitation_mm": 0.0,
-      "pressure_hpa": 1026.3,
-      "wind_speed_kmh": 9.4,
-      "wind_direction_deg": 328
-    },
-    {
-      "time": "2026-12-15T04:00",
-      "temperature_c": 7.9,
-      "humidity_pct": 75,
-      "precipitation_mm": 0.0,
-      "pressure_hpa": 1025.8,
-      "wind_speed_kmh": 9.7,
-      "wind_direction_deg": 329
-    },
-    {
-      "time": "2026-12-15T05:00",
-      "temperature_c": 7.9,
-      "humidity_pct": 74,
-      "precipitation_mm": 0.0,
-      "pressure_hpa": 1025.7,
-      "wind_speed_kmh": 9.5,
-      "wind_direction_deg": 331
-    },
-    {
-      "time": "2026-12-15T06:00",
-      "temperature_c": 7.8,
-      "humidity_pct": 75,
-      "precipitation_mm": 0.0,
-      "pressure_hpa": 1025.9,
-      "wind_speed_kmh": 9.1,
-      "wind_direction_deg": 326
-    },
-    {
-      "time": "2026-12-15T07:00",
-      "temperature_c": 8.2,
-      "humidity_pct": 74,
-      "precipitation_mm": 0.0,
-      "pressure_hpa": 1026.2,
-      "wind_speed_kmh": 8.9,
-      "wind_direction_deg": 328
-    },
-    {
-      "time": "2026-12-15T08:00",
-      "temperature_c": 8.9,
-      "humidity_pct": 72,
+      "temperature_c": 7.7,
+      "humidity_pct": 80,
       "precipitation_mm": 0.0,
       "pressure_hpa": 1026.7,
       "wind_speed_kmh": 8.7,
       "wind_direction_deg": 330
     },
     {
-      "time": "2026-12-15T09:00",
-      "temperature_c": 10.1,
-      "humidity_pct": 69,
+      "time": "2026-12-15T04:00",
+      "temperature_c": 7.6,
+      "humidity_pct": 79,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1027.0,
-      "wind_speed_kmh": 7.7,
-      "wind_direction_deg": 332
-    },
-    {
-      "time": "2026-12-15T10:00",
-      "temperature_c": 12.1,
-      "humidity_pct": 63,
-      "precipitation_mm": 0.0,
-      "pressure_hpa": 1027.0,
-      "wind_speed_kmh": 5.5,
+      "pressure_hpa": 1026.5,
+      "wind_speed_kmh": 8.9,
       "wind_direction_deg": 328
     },
     {
-      "time": "2026-12-15T11:00",
-      "temperature_c": 14.5,
-      "humidity_pct": 55,
+      "time": "2026-12-15T05:00",
+      "temperature_c": 7.6,
+      "humidity_pct": 76,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1026.8,
-      "wind_speed_kmh": 2.6,
-      "wind_direction_deg": 304
+      "pressure_hpa": 1026.5,
+      "wind_speed_kmh": 9.2,
+      "wind_direction_deg": 329
+    },
+    {
+      "time": "2026-12-15T06:00",
+      "temperature_c": 7.5,
+      "humidity_pct": 79,
+      "precipitation_mm": 0.0,
+      "pressure_hpa": 1026.6,
+      "wind_speed_kmh": 9.0,
+      "wind_direction_deg": 331
+    },
+    {
+      "time": "2026-12-15T07:00",
+      "temperature_c": 7.3,
+      "humidity_pct": 82,
+      "precipitation_mm": 0.0,
+      "pressure_hpa": 1026.9,
+      "wind_speed_kmh": 8.4,
+      "wind_direction_deg": 329
+    },
+    {
+      "time": "2026-12-15T08:00",
+      "temperature_c": 7.7,
+      "humidity_pct": 80,
+      "precipitation_mm": 0.0,
+      "pressure_hpa": 1027.2,
+      "wind_speed_kmh": 8.2,
+      "wind_direction_deg": 331
+    },
+    {
+      "time": "2026-12-15T09:00",
+      "temperature_c": 10.0,
+      "humidity_pct": 70,
+      "precipitation_mm": 0.0,
+      "pressure_hpa": 1027.5,
+      "wind_speed_kmh": 8.3,
+      "wind_direction_deg": 326
+    },
+    {
+      "time": "2026-12-15T10:00",
+      "temperature_c": 12.6,
+      "humidity_pct": 59,
+      "precipitation_mm": 0.0,
+      "pressure_hpa": 1027.8,
+      "wind_speed_kmh": 7.4,
+      "wind_direction_deg": 321
+    },
+    {
+      "time": "2026-12-15T11:00",
+      "temperature_c": 14.2,
+      "humidity_pct": 56,
+      "precipitation_mm": 0.0,
+      "pressure_hpa": 1027.7,
+      "wind_speed_kmh": 6.0,
+      "wind_direction_deg": 303
     },
     {
       "time": "2026-12-15T12:00",
-      "temperature_c": 16.1,
-      "humidity_pct": 50,
+      "temperature_c": 15.7,
+      "humidity_pct": 52,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1026.6,
-      "wind_speed_kmh": 2.0,
-      "wind_direction_deg": 225
+      "pressure_hpa": 1027.0,
+      "wind_speed_kmh": 2.3,
+      "wind_direction_deg": 288
     },
     {
       "time": "2026-12-15T13:00",
-      "temperature_c": 16.4,
-      "humidity_pct": 51,
+      "temperature_c": 16.0,
+      "humidity_pct": 52,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1026.5,
-      "wind_speed_kmh": 4.0,
-      "wind_direction_deg": 180
-    },
-    {
-      "time": "2026-12-15T14:00",
-      "temperature_c": 15.8,
-      "humidity_pct": 56,
-      "precipitation_mm": 0.0,
-      "pressure_hpa": 1026.5,
-      "wind_speed_kmh": 5.9,
-      "wind_direction_deg": 166
-    },
-    {
-      "time": "2026-12-15T15:00",
-      "temperature_c": 15.0,
-      "humidity_pct": 61,
-      "precipitation_mm": 0.0,
-      "pressure_hpa": 1026.5,
-      "wind_speed_kmh": 7.0,
-      "wind_direction_deg": 159
-    },
-    {
-      "time": "2026-12-15T16:00",
-      "temperature_c": 13.9,
-      "humidity_pct": 67,
-      "precipitation_mm": 0.0,
-      "pressure_hpa": 1026.7,
-      "wind_speed_kmh": 5.2,
+      "pressure_hpa": 1026.9,
+      "wind_speed_kmh": 1.3,
       "wind_direction_deg": 146
     },
     {
-      "time": "2026-12-15T17:00",
-      "temperature_c": 12.5,
-      "humidity_pct": 73,
+      "time": "2026-12-15T14:00",
+      "temperature_c": 15.5,
+      "humidity_pct": 55,
       "precipitation_mm": 0.0,
       "pressure_hpa": 1026.9,
-      "wind_speed_kmh": 3.4,
-      "wind_direction_deg": 108
+      "wind_speed_kmh": 4.9,
+      "wind_direction_deg": 126
+    },
+    {
+      "time": "2026-12-15T15:00",
+      "temperature_c": 14.6,
+      "humidity_pct": 60,
+      "precipitation_mm": 0.0,
+      "pressure_hpa": 1027.0,
+      "wind_speed_kmh": 6.9,
+      "wind_direction_deg": 118
+    },
+    {
+      "time": "2026-12-15T16:00",
+      "temperature_c": 13.4,
+      "humidity_pct": 69,
+      "precipitation_mm": 0.0,
+      "pressure_hpa": 1027.3,
+      "wind_speed_kmh": 5.6,
+      "wind_direction_deg": 105
+    },
+    {
+      "time": "2026-12-15T17:00",
+      "temperature_c": 11.7,
+      "humidity_pct": 80,
+      "precipitation_mm": 0.0,
+      "pressure_hpa": 1027.7,
+      "wind_speed_kmh": 3.5,
+      "wind_direction_deg": 66
     },
     {
       "time": "2026-12-15T18:00",
-      "temperature_c": 11.2,
-      "humidity_pct": 78,
+      "temperature_c": 10.3,
+      "humidity_pct": 88,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1027.2,
-      "wind_speed_kmh": 3.6,
-      "wind_direction_deg": 53
+      "pressure_hpa": 1028.0,
+      "wind_speed_kmh": 3.9,
+      "wind_direction_deg": 22
     },
     {
       "time": "2026-12-15T19:00",
-      "temperature_c": 9.9,
-      "humidity_pct": 81,
+      "temperature_c": 9.2,
+      "humidity_pct": 92,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1027.4,
-      "wind_speed_kmh": 4.5,
-      "wind_direction_deg": 29
+      "pressure_hpa": 1028.3,
+      "wind_speed_kmh": 4.7,
+      "wind_direction_deg": 9
     },
     {
       "time": "2026-12-15T20:00",
-      "temperature_c": 8.6,
-      "humidity_pct": 84,
+      "temperature_c": 8.4,
+      "humidity_pct": 92,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1027.6,
-      "wind_speed_kmh": 5.5,
-      "wind_direction_deg": 11
+      "pressure_hpa": 1028.5,
+      "wind_speed_kmh": 5.4,
+      "wind_direction_deg": 360
     },
     {
       "time": "2026-12-15T21:00",
-      "temperature_c": 7.6,
-      "humidity_pct": 86,
+      "temperature_c": 7.7,
+      "humidity_pct": 93,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1027.8,
-      "wind_speed_kmh": 6.5,
-      "wind_direction_deg": 3
+      "pressure_hpa": 1028.7,
+      "wind_speed_kmh": 5.8,
+      "wind_direction_deg": 356
     },
     {
       "time": "2026-12-15T22:00",
       "temperature_c": 7.1,
-      "humidity_pct": 88,
+      "humidity_pct": 94,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1027.9,
-      "wind_speed_kmh": 6.8,
+      "pressure_hpa": 1028.8,
+      "wind_speed_kmh": 6.1,
       "wind_direction_deg": 357
     },
     {
       "time": "2026-12-15T23:00",
-      "temperature_c": 6.8,
-      "humidity_pct": 91,
+      "temperature_c": 6.7,
+      "humidity_pct": 94,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1028.0,
+      "pressure_hpa": 1028.9,
+      "wind_speed_kmh": 6.1,
+      "wind_direction_deg": 357
+    },
+    {
+      "time": "2026-12-16T00:00",
+      "temperature_c": 6.3,
+      "humidity_pct": 94,
+      "precipitation_mm": 0.0,
+      "pressure_hpa": 1028.9,
+      "wind_speed_kmh": 6.5,
+      "wind_direction_deg": 357
+    },
+    {
+      "time": "2026-12-16T01:00",
+      "temperature_c": 6.0,
+      "humidity_pct": 94,
+      "precipitation_mm": 0.0,
+      "pressure_hpa": 1028.9,
+      "wind_speed_kmh": 6.8,
+      "wind_direction_deg": 357
+    },
+    {
+      "time": "2026-12-16T02:00",
+      "temperature_c": 5.7,
+      "humidity_pct": 94,
+      "precipitation_mm": 0.0,
+      "pressure_hpa": 1029.0,
       "wind_speed_kmh": 6.9,
       "wind_direction_deg": 354
     },
     {
-      "time": "2026-12-16T00:00",
-      "temperature_c": 6.6,
-      "humidity_pct": 92,
+      "time": "2026-12-16T03:00",
+      "temperature_c": 5.4,
+      "humidity_pct": 94,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1028.1,
-      "wind_speed_kmh": 6.6,
-      "wind_direction_deg": 351
+      "pressure_hpa": 1029.0,
+      "wind_speed_kmh": 7.2,
+      "wind_direction_deg": 354
     },
     {
-      "time": "2026-12-16T01:00",
-      "temperature_c": 6.5,
+      "time": "2026-12-16T04:00",
+      "temperature_c": 5.1,
+      "humidity_pct": 95,
+      "precipitation_mm": 0.0,
+      "pressure_hpa": 1029.0,
+      "wind_speed_kmh": 7.6,
+      "wind_direction_deg": 355
+    },
+    {
+      "time": "2026-12-16T05:00",
+      "temperature_c": 4.7,
+      "humidity_pct": 95,
+      "precipitation_mm": 0.0,
+      "pressure_hpa": 1029.1,
+      "wind_speed_kmh": 7.6,
+      "wind_direction_deg": 352
+    },
+    {
+      "time": "2026-12-16T06:00",
+      "temperature_c": 4.7,
+      "humidity_pct": 95,
+      "precipitation_mm": 0.0,
+      "pressure_hpa": 1029.2,
+      "wind_speed_kmh": 7.6,
+      "wind_direction_deg": 352
+    },
+    {
+      "time": "2026-12-16T07:00",
+      "temperature_c": 5.1,
+      "humidity_pct": 94,
+      "precipitation_mm": 0.0,
+      "pressure_hpa": 1029.6,
+      "wind_speed_kmh": 7.7,
+      "wind_direction_deg": 349
+    },
+    {
+      "time": "2026-12-16T08:00",
+      "temperature_c": 5.9,
       "humidity_pct": 92,
       "precipitation_mm": 0.0,
+      "pressure_hpa": 1030.1,
+      "wind_speed_kmh": 7.7,
+      "wind_direction_deg": 349
+    },
+    {
+      "time": "2026-12-16T09:00",
+      "temperature_c": 7.1,
+      "humidity_pct": 88,
+      "precipitation_mm": 0.0,
+      "pressure_hpa": 1030.3,
+      "wind_speed_kmh": 7.2,
+      "wind_direction_deg": 342
+    },
+    {
+      "time": "2026-12-16T10:00",
+      "temperature_c": 9.1,
+      "humidity_pct": 78,
+      "precipitation_mm": 0.0,
+      "pressure_hpa": 1030.0,
+      "wind_speed_kmh": 6.3,
+      "wind_direction_deg": 329
+    },
+    {
+      "time": "2026-12-16T11:00",
+      "temperature_c": 11.6,
+      "humidity_pct": 66,
+      "precipitation_mm": 0.0,
+      "pressure_hpa": 1029.5,
+      "wind_speed_kmh": 5.9,
+      "wind_direction_deg": 308
+    },
+    {
+      "time": "2026-12-16T12:00",
+      "temperature_c": 13.5,
+      "humidity_pct": 57,
+      "precipitation_mm": 0.0,
+      "pressure_hpa": 1028.9,
+      "wind_speed_kmh": 5.6,
+      "wind_direction_deg": 285
+    },
+    {
+      "time": "2026-12-16T13:00",
+      "temperature_c": 14.4,
+      "humidity_pct": 53,
+      "precipitation_mm": 0.0,
       "pressure_hpa": 1028.2,
+      "wind_speed_kmh": 5.9,
+      "wind_direction_deg": 259
+    },
+    {
+      "time": "2026-12-16T14:00",
+      "temperature_c": 14.7,
+      "humidity_pct": 53,
+      "precipitation_mm": 0.0,
+      "pressure_hpa": 1027.3,
+      "wind_speed_kmh": 6.7,
+      "wind_direction_deg": 234
+    },
+    {
+      "time": "2026-12-16T15:00",
+      "temperature_c": 14.6,
+      "humidity_pct": 55,
+      "precipitation_mm": 0.0,
+      "pressure_hpa": 1026.7,
+      "wind_speed_kmh": 7.4,
+      "wind_direction_deg": 223
+    },
+    {
+      "time": "2026-12-16T16:00",
+      "temperature_c": 14.0,
+      "humidity_pct": 61,
+      "precipitation_mm": 0.0,
+      "pressure_hpa": 1026.5,
+      "wind_speed_kmh": 5.6,
+      "wind_direction_deg": 225
+    },
+    {
+      "time": "2026-12-16T17:00",
+      "temperature_c": 12.9,
+      "humidity_pct": 70,
+      "precipitation_mm": 0.0,
+      "pressure_hpa": 1026.5,
+      "wind_speed_kmh": 3.1,
+      "wind_direction_deg": 249
+    },
+    {
+      "time": "2026-12-16T18:00",
+      "temperature_c": 11.7,
+      "humidity_pct": 77,
+      "precipitation_mm": 0.0,
+      "pressure_hpa": 1026.5,
+      "wind_speed_kmh": 2.3,
+      "wind_direction_deg": 309
+    },
+    {
+      "time": "2026-12-16T19:00",
+      "temperature_c": 10.1,
+      "humidity_pct": 82,
+      "precipitation_mm": 0.0,
+      "pressure_hpa": 1026.4,
+      "wind_speed_kmh": 3.5,
+      "wind_direction_deg": 336
+    },
+    {
+      "time": "2026-12-16T20:00",
+      "temperature_c": 8.4,
+      "humidity_pct": 85,
+      "precipitation_mm": 0.0,
+      "pressure_hpa": 1026.4,
+      "wind_speed_kmh": 5.2,
+      "wind_direction_deg": 344
+    },
+    {
+      "time": "2026-12-16T21:00",
+      "temperature_c": 7.1,
+      "humidity_pct": 88,
+      "precipitation_mm": 0.0,
+      "pressure_hpa": 1026.2,
+      "wind_speed_kmh": 6.3,
+      "wind_direction_deg": 347
+    },
+    {
+      "time": "2026-12-16T22:00",
+      "temperature_c": 6.6,
+      "humidity_pct": 89,
+      "precipitation_mm": 0.0,
+      "pressure_hpa": 1025.8,
       "wind_speed_kmh": 6.6,
       "wind_direction_deg": 347
     },
     {
-      "time": "2026-12-16T02:00",
-      "temperature_c": 6.6,
-      "humidity_pct": 91,
-      "precipitation_mm": 0.0,
-      "pressure_hpa": 1028.2,
-      "wind_speed_kmh": 6.5,
-      "wind_direction_deg": 341
-    },
-    {
-      "time": "2026-12-16T03:00",
-      "temperature_c": 6.6,
-      "humidity_pct": 90,
-      "precipitation_mm": 0.0,
-      "pressure_hpa": 1028.2,
-      "wind_speed_kmh": 6.6,
-      "wind_direction_deg": 338
-    },
-    {
-      "time": "2026-12-16T04:00",
-      "temperature_c": 6.7,
-      "humidity_pct": 90,
-      "precipitation_mm": 0.0,
-      "pressure_hpa": 1028.1,
-      "wind_speed_kmh": 6.4,
-      "wind_direction_deg": 333
-    },
-    {
-      "time": "2026-12-16T05:00",
-      "temperature_c": 6.8,
-      "humidity_pct": 90,
-      "precipitation_mm": 0.0,
-      "pressure_hpa": 1028.0,
-      "wind_speed_kmh": 6.8,
-      "wind_direction_deg": 328
-    },
-    {
-      "time": "2026-12-16T06:00",
-      "temperature_c": 7.0,
-      "humidity_pct": 89,
-      "precipitation_mm": 0.0,
-      "pressure_hpa": 1028.0,
-      "wind_speed_kmh": 6.7,
-      "wind_direction_deg": 324
-    },
-    {
-      "time": "2026-12-16T07:00",
-      "temperature_c": 7.3,
-      "humidity_pct": 86,
-      "precipitation_mm": 0.0,
-      "pressure_hpa": 1028.2,
-      "wind_speed_kmh": 7.0,
-      "wind_direction_deg": 325
-    },
-    {
-      "time": "2026-12-16T08:00",
-      "temperature_c": 7.7,
-      "humidity_pct": 81,
-      "precipitation_mm": 0.0,
-      "pressure_hpa": 1028.5,
-      "wind_speed_kmh": 7.3,
-      "wind_direction_deg": 327
-    },
-    {
-      "time": "2026-12-16T09:00",
-      "temperature_c": 8.7,
-      "humidity_pct": 75,
-      "precipitation_mm": 0.0,
-      "pressure_hpa": 1028.6,
-      "wind_speed_kmh": 6.9,
-      "wind_direction_deg": 321
-    },
-    {
-      "time": "2026-12-16T10:00",
-      "temperature_c": 10.6,
-      "humidity_pct": 67,
-      "precipitation_mm": 0.0,
-      "pressure_hpa": 1028.2,
-      "wind_speed_kmh": 6.3,
-      "wind_direction_deg": 301
-    },
-    {
-      "time": "2026-12-16T11:00",
-      "temperature_c": 13.0,
-      "humidity_pct": 58,
-      "precipitation_mm": 0.0,
-      "pressure_hpa": 1027.6,
-      "wind_speed_kmh": 6.5,
-      "wind_direction_deg": 273
-    },
-    {
-      "time": "2026-12-16T12:00",
-      "temperature_c": 14.8,
-      "humidity_pct": 53,
-      "precipitation_mm": 0.0,
-      "pressure_hpa": 1027.0,
-      "wind_speed_kmh": 8.0,
-      "wind_direction_deg": 252
-    },
-    {
-      "time": "2026-12-16T13:00",
-      "temperature_c": 15.6,
-      "humidity_pct": 57,
-      "precipitation_mm": 0.0,
-      "pressure_hpa": 1026.4,
-      "wind_speed_kmh": 9.6,
-      "wind_direction_deg": 236
-    },
-    {
-      "time": "2026-12-16T14:00",
-      "temperature_c": 15.7,
-      "humidity_pct": 65,
-      "precipitation_mm": 0.0,
-      "pressure_hpa": 1025.7,
-      "wind_speed_kmh": 11.7,
-      "wind_direction_deg": 225
-    },
-    {
-      "time": "2026-12-16T15:00",
-      "temperature_c": 15.4,
-      "humidity_pct": 73,
-      "precipitation_mm": 0.0,
-      "pressure_hpa": 1025.2,
-      "wind_speed_kmh": 12.8,
-      "wind_direction_deg": 218
-    },
-    {
-      "time": "2026-12-16T16:00",
-      "temperature_c": 14.6,
-      "humidity_pct": 79,
-      "precipitation_mm": 0.0,
-      "pressure_hpa": 1024.9,
-      "wind_speed_kmh": 12.0,
-      "wind_direction_deg": 213
-    },
-    {
-      "time": "2026-12-16T17:00",
-      "temperature_c": 13.3,
-      "humidity_pct": 85,
-      "precipitation_mm": 0.0,
-      "pressure_hpa": 1024.8,
-      "wind_speed_kmh": 9.7,
-      "wind_direction_deg": 207
-    },
-    {
-      "time": "2026-12-16T18:00",
-      "temperature_c": 12.1,
-      "humidity_pct": 89,
-      "precipitation_mm": 0.0,
-      "pressure_hpa": 1024.7,
-      "wind_speed_kmh": 7.1,
-      "wind_direction_deg": 204
-    },
-    {
-      "time": "2026-12-16T19:00",
-      "temperature_c": 11.3,
-      "humidity_pct": 90,
-      "precipitation_mm": 0.0,
-      "pressure_hpa": 1024.6,
-      "wind_speed_kmh": 4.1,
-      "wind_direction_deg": 218
-    },
-    {
-      "time": "2026-12-16T20:00",
-      "temperature_c": 10.5,
-      "humidity_pct": 88,
-      "precipitation_mm": 0.0,
-      "pressure_hpa": 1024.5,
-      "wind_speed_kmh": 2.9,
-      "wind_direction_deg": 277
-    },
-    {
-      "time": "2026-12-16T21:00",
-      "temperature_c": 9.6,
-      "humidity_pct": 88,
-      "precipitation_mm": 0.0,
-      "pressure_hpa": 1024.3,
-      "wind_speed_kmh": 4.8,
-      "wind_direction_deg": 318
-    },
-    {
-      "time": "2026-12-16T22:00",
-      "temperature_c": 8.5,
-      "humidity_pct": 90,
-      "precipitation_mm": 0.0,
-      "pressure_hpa": 1023.9,
-      "wind_speed_kmh": 5.9,
-      "wind_direction_deg": 323
-    },
-    {
       "time": "2026-12-16T23:00",
-      "temperature_c": 7.6,
-      "humidity_pct": 92,
+      "temperature_c": 6.6,
+      "humidity_pct": 89,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1023.4,
+      "pressure_hpa": 1025.4,
       "wind_speed_kmh": 6.4,
-      "wind_direction_deg": 329
+      "wind_direction_deg": 344
     },
     {
       "time": "2026-12-17T00:00",
-      "temperature_c": 7.0,
-      "humidity_pct": 93,
+      "temperature_c": 6.5,
+      "humidity_pct": 89,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1022.9,
-      "wind_speed_kmh": 6.8,
-      "wind_direction_deg": 332
+      "pressure_hpa": 1024.8,
+      "wind_speed_kmh": 6.4,
+      "wind_direction_deg": 344
     },
     {
       "time": "2026-12-17T01:00",
-      "temperature_c": 7.0,
-      "humidity_pct": 93,
+      "temperature_c": 6.1,
+      "humidity_pct": 90,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1022.3,
-      "wind_speed_kmh": 7.4,
-      "wind_direction_deg": 331
+      "pressure_hpa": 1024.1,
+      "wind_speed_kmh": 6.8,
+      "wind_direction_deg": 342
     },
     {
       "time": "2026-12-17T02:00",
-      "temperature_c": 6.9,
+      "temperature_c": 5.6,
       "humidity_pct": 92,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1021.7,
+      "pressure_hpa": 1023.4,
       "wind_speed_kmh": 7.6,
-      "wind_direction_deg": 335
+      "wind_direction_deg": 341
     },
     {
       "time": "2026-12-17T03:00",
-      "temperature_c": 6.9,
-      "humidity_pct": 92,
+      "temperature_c": 5.3,
+      "humidity_pct": 93,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1021.1,
-      "wind_speed_kmh": 7.9,
-      "wind_direction_deg": 336
+      "pressure_hpa": 1022.7,
+      "wind_speed_kmh": 8.0,
+      "wind_direction_deg": 342
     },
     {
       "time": "2026-12-17T04:00",
-      "temperature_c": 6.7,
+      "temperature_c": 5.7,
       "humidity_pct": 93,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1020.5,
-      "wind_speed_kmh": 8.1,
-      "wind_direction_deg": 339
+      "pressure_hpa": 1021.8,
+      "wind_speed_kmh": 8.0,
+      "wind_direction_deg": 341
     },
     {
       "time": "2026-12-17T05:00",
-      "temperature_c": 6.7,
-      "humidity_pct": 94,
+      "temperature_c": 6.0,
+      "humidity_pct": 93,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1020.0,
-      "wind_speed_kmh": 7.9,
+      "pressure_hpa": 1020.9,
+      "wind_speed_kmh": 7.7,
       "wind_direction_deg": 344
     },
     {
       "time": "2026-12-17T06:00",
-      "temperature_c": 6.9,
+      "temperature_c": 6.6,
       "humidity_pct": 94,
       "precipitation_mm": 0.0,
-      "pressure_hpa": 1019.5,
-      "wind_speed_kmh": 7.7,
-      "wind_direction_deg": 349
+      "pressure_hpa": 1020.0,
+      "wind_speed_kmh": 7.6,
+      "wind_direction_deg": 348
     },
     {
       "time": "2026-12-17T07:00",
@@ -1522,45 +1522,45 @@
   "daily": [
     {
       "date": "2026-12-12",
-      "temp_max_c": 14.7,
-      "temp_min_c": 4.3,
+      "temp_max_c": 14.5,
+      "temp_min_c": 3.8,
       "precipitation_sum_mm": 0.0,
       "wind_speed_max_kmh": 8.3
     },
     {
       "date": "2026-12-13",
       "temp_max_c": 15.0,
-      "temp_min_c": 5.7,
+      "temp_min_c": 4.7,
       "precipitation_sum_mm": 0.0,
       "wind_speed_max_kmh": 8.3
     },
     {
       "date": "2026-12-14",
-      "temp_max_c": 16.0,
-      "temp_min_c": 5.3,
+      "temp_max_c": 15.8,
+      "temp_min_c": 5.4,
       "precipitation_sum_mm": 0.0,
-      "wind_speed_max_kmh": 8.7
+      "wind_speed_max_kmh": 8.6
     },
     {
       "date": "2026-12-15",
-      "temp_max_c": 16.4,
-      "temp_min_c": 6.6,
+      "temp_max_c": 16.0,
+      "temp_min_c": 6.3,
       "precipitation_sum_mm": 0.0,
-      "wind_speed_max_kmh": 9.7
+      "wind_speed_max_kmh": 9.2
     },
     {
       "date": "2026-12-16",
-      "temp_max_c": 15.7,
-      "temp_min_c": 6.5,
+      "temp_max_c": 14.8,
+      "temp_min_c": 4.7,
       "precipitation_sum_mm": 0.0,
-      "wind_speed_max_kmh": 12.8
+      "wind_speed_max_kmh": 7.7
     },
     {
       "date": "2026-12-17",
       "temp_max_c": 14.4,
-      "temp_min_c": 6.7,
+      "temp_min_c": 5.3,
       "precipitation_sum_mm": 9.8,
-      "wind_speed_max_kmh": 8.1
+      "wind_speed_max_kmh": 8.0
     },
     {
       "date": "2026-12-18",
