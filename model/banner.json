@@ -1,8 +1,8 @@
 {
   "station": "El Masnou NE",
-  "generated_at_utc": "2026-12-16T20:03:12.932548+00:00",
+  "generated_at_utc": "2026-12-16T20:13:12.688788+00:00",
   "matched_model_time": "2026-12-16T20:00",
-  "observed_time_utc": "2026,12,16,20,2,57",
+  "observed_time_utc": "2026,12,16,20,12,57",
   "real": {
     "temperature_c": 12.6,
     "humidity_pct": 88,
