@@ -1,16 +1,16 @@
 {
   "station": "El Masnou NE",
-  "generated_at_utc": "2026-12-17T16:13:12.901638+00:00",
+  "generated_at_utc": "2026-12-17T16:23:13.844065+00:00",
   "matched_model_time": "2026-12-17T16:00",
-  "observed_time_utc": "2026,12,17,16,12,59",
+  "observed_time_utc": "2026,12,17,16,22,59",
   "real": {
     "temperature_c": 13.0,
     "humidity_pct": 94,
-    "pressure_hpa": 1010.7,
+    "pressure_hpa": 1010.6,
     "wind_speed_kmh": 4.0,
-    "wind_gust_kmh": 7.0,
+    "wind_gust_kmh": 9.0,
     "dominant_wind_dir": "ENE",
-    "rain_today_mm": 10.7
+    "rain_today_mm": 11.0
   },
   "forecast": {
     "temperature_c": 13.0,
@@ -21,14 +21,14 @@
   "deviation": {
     "temperature_c": 0.0,
     "humidity_pct": -1,
-    "pressure_hpa": 0.6,
+    "pressure_hpa": 0.5,
     "wind_speed_kmh": -11.6
   },
   "learning": {
     "bias_temperature_c": {
-      "h6": 2.38,
-      "h12": 2.72,
-      "h24": 2.76
+      "h6": 2.28,
+      "h12": 2.6,
+      "h24": 2.66
     },
     "samples": {
       "h6": 30,
