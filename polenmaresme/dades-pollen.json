@@ -1,6 +1,6 @@
 {
   "zona": "Maresme central",
-  "data": "21/12/2026 01:34",
+  "data": "21/12/2026 02:34",
   "indexTotal": 10,
   "risc": "baix",
   "dominant": {
@@ -15,15 +15,15 @@
     },
     {
       "nom": "Cupressàcies",
-      "valor": 16
+      "valor": 17
     },
     {
       "nom": "Parietària",
-      "valor": 16
+      "valor": 17
     },
     {
       "nom": "Pi",
-      "valor": 9
+      "valor": 10
     },
     {
       "nom": "Gramínies",
