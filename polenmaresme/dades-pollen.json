@@ -1,6 +1,6 @@
 {
   "zona": "Maresme central",
-  "data": "21/12/2026 10:04",
+  "data": "21/12/2026 10:34",
   "indexTotal": 12,
   "risc": "baix",
   "dominant": {
@@ -38,12 +38,12 @@
   "previsio": [
     {
       "dia": "Demà",
-      "index": 12,
+      "index": 14,
       "risc": "baix"
     },
     {
       "dia": "Demà passat",
-      "index": 12,
+      "index": 15,
       "risc": "baix"
     }
   ]
