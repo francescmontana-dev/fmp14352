@@ -1,11 +1,11 @@
 {
   "zona": "Maresme central",
-  "data": "22/12/2026 20:04",
-  "indexTotal": 11,
+  "data": "22/12/2026 20:34",
+  "indexTotal": 12,
   "risc": "baix",
   "dominant": {
-    "nom": "Cupressàcies",
-    "text": "Predomini de cupressàcies segons condicions locals."
+    "nom": "Parietària",
+    "text": "Predomini de parietària segons condicions locals."
   },
   "comentari": "Model automàtic basat en meteorologia local i temporada.",
   "tipus": [
@@ -15,15 +15,15 @@
     },
     {
       "nom": "Cupressàcies",
-      "valor": 18
+      "valor": 19
     },
     {
       "nom": "Parietària",
-      "valor": 18
+      "valor": 21
     },
     {
       "nom": "Pi",
-      "valor": 9
+      "valor": 11
     },
     {
       "nom": "Gramínies",
@@ -38,12 +38,12 @@
   "previsio": [
     {
       "dia": "Demà",
-      "index": 11,
+      "index": 14,
       "risc": "baix"
     },
     {
       "dia": "Demà passat",
-      "index": 11,
+      "index": 15,
       "risc": "baix"
     }
   ]
