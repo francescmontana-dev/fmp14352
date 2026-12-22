@@ -1,7 +1,7 @@
 {
   "zona": "Maresme central",
-  "data": "22/12/2026 23:04",
-  "indexTotal": 11,
+  "data": "22/12/2026 23:34",
+  "indexTotal": 10,
   "risc": "baix",
   "dominant": {
     "nom": "Parietària",
@@ -23,7 +23,7 @@
     },
     {
       "nom": "Pi",
-      "valor": 10
+      "valor": 8
     },
     {
       "nom": "Gramínies",
@@ -38,12 +38,12 @@
   "previsio": [
     {
       "dia": "Demà",
-      "index": 8,
+      "index": 7,
       "risc": "baix"
     },
     {
       "dia": "Demà passat",
-      "index": 7,
+      "index": 6,
       "risc": "baix"
     }
   ]
