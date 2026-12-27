@@ -1,6 +1,6 @@
 {
   "station": "El Masnou NE",
-  "generated_at_utc": "2026-12-27T10:13:12.495660+00:00",
+  "generated_at_utc": "2026-12-27T10:23:12.493085+00:00",
   "latitude": 41.48,
   "longitude": 2.31,
   "timezone": "UTC",
@@ -631,7 +631,7 @@
       "time": "2026-12-29T21:00",
       "temperature_c": 10.0,
       "humidity_pct": 97,
-      "precipitation_mm": 0.0,
+      "precipitation_mm": 0.1,
       "pressure_hpa": 1025.6,
       "wind_speed_kmh": 4.7,
       "wind_direction_deg": 360
@@ -883,7 +883,7 @@
       "time": "2026-12-31T01:00",
       "temperature_c": 10.4,
       "humidity_pct": 87,
-      "precipitation_mm": 0.0,
+      "precipitation_mm": 0.1,
       "pressure_hpa": 1012.6,
       "wind_speed_kmh": 7.2,
       "wind_direction_deg": 288
@@ -892,7 +892,7 @@
       "time": "2026-12-31T02:00",
       "temperature_c": 10.1,
       "humidity_pct": 85,
-      "precipitation_mm": 0.0,
+      "precipitation_mm": 0.1,
       "pressure_hpa": 1012.4,
       "wind_speed_kmh": 7.0,
       "wind_direction_deg": 291
@@ -901,7 +901,7 @@
       "time": "2026-12-31T03:00",
       "temperature_c": 9.9,
       "humidity_pct": 84,
-      "precipitation_mm": 0.0,
+      "precipitation_mm": 0.1,
       "pressure_hpa": 1012.4,
       "wind_speed_kmh": 6.4,
       "wind_direction_deg": 297
@@ -910,7 +910,7 @@
       "time": "2026-12-31T04:00",
       "temperature_c": 9.6,
       "humidity_pct": 84,
-      "precipitation_mm": 0.0,
+      "precipitation_mm": 0.1,
       "pressure_hpa": 1012.4,
       "wind_speed_kmh": 5.9,
       "wind_direction_deg": 308
@@ -919,7 +919,7 @@
       "time": "2026-12-31T05:00",
       "temperature_c": 9.4,
       "humidity_pct": 85,
-      "precipitation_mm": 0.0,
+      "precipitation_mm": 0.1,
       "pressure_hpa": 1012.6,
       "wind_speed_kmh": 5.9,
       "wind_direction_deg": 322
@@ -928,7 +928,7 @@
       "time": "2026-12-31T06:00",
       "temperature_c": 9.4,
       "humidity_pct": 86,
-      "precipitation_mm": 0.0,
+      "precipitation_mm": 0.1,
       "pressure_hpa": 1012.8,
       "wind_speed_kmh": 6.0,
       "wind_direction_deg": 327
@@ -937,7 +937,7 @@
       "time": "2026-12-31T07:00",
       "temperature_c": 9.5,
       "humidity_pct": 86,
-      "precipitation_mm": 0.0,
+      "precipitation_mm": 0.1,
       "pressure_hpa": 1013.3,
       "wind_speed_kmh": 5.6,
       "wind_direction_deg": 320
@@ -946,7 +946,7 @@
       "time": "2026-12-31T08:00",
       "temperature_c": 9.7,
       "humidity_pct": 86,
-      "precipitation_mm": 0.0,
+      "precipitation_mm": 0.1,
       "pressure_hpa": 1013.8,
       "wind_speed_kmh": 5.2,
       "wind_direction_deg": 304
@@ -955,7 +955,7 @@
       "time": "2026-12-31T09:00",
       "temperature_c": 10.1,
       "humidity_pct": 84,
-      "precipitation_mm": 0.0,
+      "precipitation_mm": 0.1,
       "pressure_hpa": 1014.2,
       "wind_speed_kmh": 6.7,
       "wind_direction_deg": 286
@@ -1538,7 +1538,7 @@
       "date": "2026-12-29",
       "temp_max_c": 14.4,
       "temp_min_c": 5.9,
-      "precipitation_sum_mm": 0.0,
+      "precipitation_sum_mm": 0.1,
       "wind_speed_max_kmh": 7.6
     },
     {
@@ -1552,7 +1552,7 @@
       "date": "2026-12-31",
       "temp_max_c": 13.6,
       "temp_min_c": 6.4,
-      "precipitation_sum_mm": 0.0,
+      "precipitation_sum_mm": 0.9,
       "wind_speed_max_kmh": 20.0
     },
     {
