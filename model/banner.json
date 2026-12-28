@@ -1,14 +1,14 @@
 {
   "station": "El Masnou NE",
-  "generated_at_utc": "2026-12-28T17:13:12.757737+00:00",
+  "generated_at_utc": "2026-12-28T17:23:12.780365+00:00",
   "matched_model_time": "2026-12-28T17:00",
-  "observed_time_utc": "2026,12,28,17,12,43",
+  "observed_time_utc": "2026,12,28,17,22,43",
   "real": {
-    "temperature_c": 14.5,
-    "humidity_pct": 67,
+    "temperature_c": 14.4,
+    "humidity_pct": 68,
     "pressure_hpa": 1024.7,
-    "wind_speed_kmh": 3.0,
-    "wind_gust_kmh": 5.0,
+    "wind_speed_kmh": 2.0,
+    "wind_gust_kmh": 4.0,
     "dominant_wind_dir": "NNW",
     "rain_today_mm": 0.0
   },
@@ -19,16 +19,16 @@
     "wind_speed_kmh": 3.3
   },
   "deviation": {
-    "temperature_c": 1.3,
-    "humidity_pct": -6,
+    "temperature_c": 1.2,
+    "humidity_pct": -5,
     "pressure_hpa": 0.7,
-    "wind_speed_kmh": -0.3
+    "wind_speed_kmh": -1.3
   },
   "learning": {
     "bias_temperature_c": {
-      "h6": 2.52,
-      "h12": 2.37,
-      "h24": 2.49
+      "h6": 2.6,
+      "h12": 2.41,
+      "h24": 2.56
     },
     "samples": {
       "h6": 30,
@@ -38,7 +38,7 @@
   },
   "quality": {
     "temperature": "media",
-    "humidity": "media",
+    "humidity": "baja",
     "pressure": "baja",
     "wind": "baja"
   }
