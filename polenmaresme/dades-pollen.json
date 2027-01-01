@@ -1,6 +1,6 @@
 {
   "zona": "Maresme central",
-  "data": "01/01/2027 03:34",
+  "data": "01/01/2027 04:04",
   "indexTotal": 10,
   "risc": "baix",
   "dominant": {
@@ -15,15 +15,15 @@
     },
     {
       "nom": "Cupressàcies",
-      "valor": 17
+      "valor": 16
     },
     {
       "nom": "Parietària",
-      "valor": 17
+      "valor": 16
     },
     {
       "nom": "Pi",
-      "valor": 10
+      "valor": 8
     },
     {
       "nom": "Gramínies",
@@ -38,12 +38,12 @@
   "previsio": [
     {
       "dia": "Demà",
-      "index": 9,
+      "index": 7,
       "risc": "baix"
     },
     {
       "dia": "Demà passat",
-      "index": 9,
+      "index": 6,
       "risc": "baix"
     }
   ]
