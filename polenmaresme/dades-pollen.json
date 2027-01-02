@@ -1,6 +1,6 @@
 {
   "zona": "Maresme central",
-  "data": "02/01/2027 03:34",
+  "data": "02/01/2027 04:04",
   "indexTotal": 11,
   "risc": "baix",
   "dominant": {
@@ -23,7 +23,7 @@
     },
     {
       "nom": "Pi",
-      "valor": 10
+      "valor": 9
     },
     {
       "nom": "Gramínies",
